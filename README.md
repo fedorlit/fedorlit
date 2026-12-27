@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://fedorlitvinov.com"><img src="https://img.shields.io/badge/Portfolio-FF3670?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://fedorlitvinov.com"><img src="assets/portfolio.svg" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/fedorlit/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:Fedorlit2550@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -57,6 +57,6 @@ I build native Android apps with Kotlin and Jetpack Compose, using MVVM and Clea
 
 **Tools**
 
-![Android Studio](https://img.shields.io/badge/Android%20Studio-346AC1?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Android Studio](assets/android-studio.svg)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
