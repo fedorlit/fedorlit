@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>Junior Android Developer</b> · Kotlin & Jetpack Compose<br>
+  <b>Android Developer</b> · Kotlin & Jetpack Compose<br>
   Alicante, Spain
 </p>
 
@@ -17,7 +17,7 @@
 
 ## About me
 
-I build native Android apps with Kotlin and Jetpack Compose, using MVVM and Clean Architecture. I trained in multiplatform app development (DAM) and am now specializing in cybersecurity.
+I build native Android apps with Kotlin and Jetpack Compose, using MVVM and Clean Architecture. I trained in multiplatform app development (DAM) and completed a specialization in cybersecurity.
 
 ## Featured projects
 
