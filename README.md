@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>Android Developer</b> · Kotlin & Jetpack Compose<br>
+  <b>Desarrollador de aplicaciones multiplataforma</b><br>
   Alicante, Spain
 </p>
 
@@ -17,7 +17,7 @@
 
 ## About me
 
-I build native Android apps with Kotlin and Jetpack Compose, using MVVM and Clean Architecture. I trained in multiplatform app development (DAM) and completed a specialization in cybersecurity.
+I build mobile, desktop and web applications with Kotlin, Java and TypeScript. I trained in multiplatform app development (DAM) and completed a specialization in cybersecurity.
 
 ## Featured projects
 
