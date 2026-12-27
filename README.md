@@ -23,6 +23,7 @@ I build mobile, desktop and web applications with Kotlin, Java and TypeScript. I
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [**fedorlitvinov.com**](https://github.com/fedorlit/fedorlitvinov.com) | My personal website ([visit it](https://fedorlitvinov.com)) | HTML, CSS, JavaScript |
 | [**KmpWeather**](https://github.com/fedorlit/KmpWeather) | Weather app with shared code | Kotlin Multiplatform, Compose Multiplatform |
 | [**Restaurant FLK**](https://github.com/fedorlit/Restaurant-FLK) | Restaurant ordering app with an admin panel | Compose, Firebase, Koin |
 | [**NewsApp**](https://github.com/fedorlit/NewsApp) | Headlines by category, with an in-app reader | Compose, Hilt, Retrofit |
